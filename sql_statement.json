@@ -1,0 +1,4 @@
+{
+  "warehouse_id": "6c89c47028966b20",
+  "statement": "SELECT current_timestamp() AS ts, 1 AS ok"
+}

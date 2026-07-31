@@ -1,0 +1,7 @@
+{
+  "cluster_name": "my-cluster",
+  "spark_version": "16.4.x-scala2.12",
+  "node_type_id": "i3.xlarge",
+  "num_workers": 2,
+  "autotermination_minutes": 60
+}
